@@ -1,916 +1,792 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="google-adsense-account" content="ca-pub-4308663574155703" />
+    <title>Kaushik Sundar · Solution Architect &amp; Full-Stack Engineer</title>
+    <meta
+      name="description"
+      content="Kaushik Sundar is a solution architect and full-stack engineer with over a decade of experience building scalable products across Telecom, Agri-Tech, Manufacturing and Education."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ["Fraunces", "Georgia", "serif"],
+              sans: ["Inter", "system-ui", "sans-serif"],
+              mono: ["JetBrains Mono", "ui-monospace", "monospace"],
+            },
+            colors: { cream: "#faf7f2", ink: "#1e1b4b" },
+          },
+        },
+      };
+    </script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4308663574155703"
      crossorigin="anonymous"></script>
+    <style>
+      body { background: #faf7f2; }
+      .grad-text {
+        background: linear-gradient(90deg, #6366f1, #a855f7 50%, #ec4899);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .blob { filter: blur(70px); opacity: 0.45; }
+      .chip { display: inline-flex; align-items: center; padding: 0.15rem 0.65rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 500; }
+      .t-practice { background: #fef3c7; color: #92400e; }
+      .t-front { background: #e0e7ff; color: #3730a3; }
+      .t-back { background: #fce7f3; color: #9d174d; }
+      .t-data { background: #d1fae5; color: #065f46; }
+      .t-cloud { background: #e0f2fe; color: #075985; }
+      .cube-sticker { transition: fill 0.45s ease; }
+
+      .js .reveal { opacity: 0; }
+      .js .reveal.in { opacity: 1; transition: opacity 0.7s ease, transform 0.7s ease; }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .js .reveal { transform: translateY(18px); }
+        .js .reveal.in { transform: none; }
+        .float { animation: float 6s ease-in-out infinite; }
+        .float-slow { animation: float 9s ease-in-out infinite; }
+        .flow { animation: flow 1.6s linear infinite; }
+        .blink { animation: blink 2.4s ease-in-out infinite; }
+        .spin-slow { animation: spin 40s linear infinite; transform-origin: center; transform-box: fill-box; }
+        @keyframes float { 50% { transform: translateY(-10px); } }
+        @keyframes flow { to { stroke-dashoffset: -24; } }
+        @keyframes blink { 50% { opacity: 0.25; } }
+        @keyframes spin { to { transform: rotate(360deg); } }
+      }
+    </style>
   </head>
 
-  <body>
-    <div>
-      <!-- This example requires Tailwind CSS v2.0+ -->
-      <div class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500">
-        <div class="min-h-screen m-auto content-around pt-6">
-          <div
-            class="lg:grid lg:grid-cols-1 lg:gap-8 lg:items-centerflex-1 min-h-screen content-around"
-          >
-            <div class="text-center flex flex-col min-h-screen justify-center">
-              <h1 class="text-4xl text-white font-thin sm:text-5xl md:text-6xl">
-                <span class="block xl:inline">Hello, I am </span>
-                <span class="block xl:inline font-bold">Kaushik Sundar</span>
-              </h1>
-              <p
-                class="mt-3 max-w-md mx-auto font-thin text-xl text-white md:mt-5 md:max-w-5xl"
-              >
-                Over the past decade, I've embarked on a multifaceted journey as
-                an architecture and full-stack developer, driven by a passion
-                for technology and a commitment to continual growth. Embracing a
-                framework and language-neutral approach, I've honed my skills in
-                crafting scalable solutions for both mobile and web platforms,
-                delving into front-end technologies like React and Angular while
-                mastering backend languages such as Java and Node.js. Alongside
-                technical pursuits, I've found fulfillment in mentoring aspiring
-                developers, fostering a culture of collaboration and
-                wisdom-sharing.
-              </p>
-              <p
-                class="mt-3 max-w-md mx-auto font-thin text-xl text-white md:mt-5 md:max-w-5xl"
-              >
-                Moreover, I've ventured into cross-domain technology
-                development, applying my expertise in diverse industries such as
-                Telecom, Agri-Tech, Manufacturing, and Education. This
-                experience has broadened my perspective, allowing me to tackle
-                unique challenges and innovate across various sectors. As I
-                reflect on this enriching journey, I'm grateful for the
-                opportunities that have shaped me and excited for the challenges
-                that lie ahead in the ever-evolving landscape of technology.
-              </p>
-              <div class="grid gap-6 grid-cols-5 w-64 mx-auto pt-4">
-                <div class="mx-auto bg-white p-1 rounded-full">
-                  <a class="" href="https://github.com/kaushik-xs"
-                    ><img
-                      class="grid items-center"
-                      width="32"
-                      src="./assets/profile_logos/600px-Octicons-mark-github.png"
-                  /></a>
-                </div>
-                <div class="mx-auto bg-white p-1 rounded-full">
-                  <img
-                    class="grid"
-                    width="32"
-                    src="./assets/profile_logos/512px-Stack_Overflow_icon.png"
-                  />
-                </div>
-                <div class="mx-auto bg-white p-1 rounded-full">
-                  <img
-                    class="grid"
-                    width="32"
-                    src="./assets/profile_logos/hacker.png"
-                  />
-                </div>
-                <div class="mx-auto bg-white p-1 rounded-full">
-                  <a
-                    href="https://www.worldcubeassociation.org/persons/2009SUND02"
-                    ><img
-                      class="grid"
-                      width="32"
-                      src="./assets/profile_logos/1280px-World_Cube_Association.png"
-                  /></a>
-                </div>
-                <div class="mx-auto bg-white p-1 rounded-full">
-                  <a href="https://registry.terraform.io/namespaces/kaushik-xs"
-                    ><img
-                      class="grid"
-                      width="32"
-                      src="./assets/profile_logos/file_type_terraform_icon_130125.png"
-                  /></a>
-                </div>
-              </div>
-              <div class="mt-5 max-w-md mx-auto flex justify-center pb-6">
-                <div>
-                  <a
-                    href="https://forms.gle/zZBgGhY8aJ1Q6qj3A"
-                    class="inline-flex items-center px-4 py-3 h-10 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500"
-                    >Hire me</a
-                  >
-                </div>
-                <div class="ml-2">
-                  <a
-                    href="/Kaushik_Sundar_CV.pdf"
-                    class="inline-flex items-center px-4 py-3 h-10 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500"
-                  >
-                    <!-- Heroicon name: solid/mail -->
+  <body class="font-sans text-slate-600 antialiased overflow-x-hidden">
+    <!-- Icon sprite: industry glyphs reused across the page -->
+    <svg width="0" height="0" class="absolute" aria-hidden="true">
+      <defs>
+        <symbol id="ic-telecom" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="24" cy="16" r="3" />
+          <path d="M24 19 16 44M24 19l8 25M18.5 36h11M20.5 28h7" />
+          <path d="M16 10a11 11 0 0 0 0 12M32 10a11 11 0 0 1 0 12M10 5a18 18 0 0 0 0 22M38 5a18 18 0 0 1 0 22" />
+        </symbol>
+        <symbol id="ic-agri" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M24 42V22M12 42h24" />
+          <path d="M24 30c0-9-7-14-15-14 0 8 6 14 15 14Z" />
+          <path d="M24 23c0-9 7-15 16-15 0 9-7 15-16 15Z" />
+        </symbol>
+        <symbol id="ic-mfg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 42V22l10 6v-6l10 6v-6l10 6V8h7v34Z" />
+          <path d="M11 35h4M20 35h4M29 35h4M35 14h7" />
+        </symbol>
+        <symbol id="ic-edu" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 18 24 9l20 9-20 9Z" />
+          <path d="M12 22v10c0 4 24 4 24 0V22M44 18v11" />
+        </symbol>
+      </defs>
+    </svg>
 
-                    Résumé
-                  </a>
-                </div>
-              </div>
+    <!-- Navigation -->
+    <header class="fixed inset-x-0 top-0 z-50">
+      <nav class="mx-auto mt-3 flex max-w-6xl items-center justify-between rounded-2xl border border-white/60 bg-white/70 px-4 py-2.5 shadow-sm backdrop-blur-md sm:mx-6 lg:mx-auto mx-3">
+        <a href="#top" class="flex items-center gap-2 font-display text-lg font-semibold text-ink">
+          <span class="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 text-sm text-white">KS</span>
+          <span class="hidden sm:inline">Kaushik Sundar</span>
+        </a>
+        <div class="flex items-center gap-1 text-sm font-medium sm:gap-2">
+          <a href="#about" class="hidden rounded-lg px-3 py-1.5 hover:bg-indigo-50 hover:text-ink md:inline">About</a>
+          <a href="#journey" class="hidden rounded-lg px-3 py-1.5 hover:bg-indigo-50 hover:text-ink md:inline">Journey</a>
+          <a href="#architecture" class="hidden rounded-lg px-3 py-1.5 hover:bg-indigo-50 hover:text-ink md:inline">Architecture</a>
+          <a href="/Kaushik_Sundar_CV.pdf" class="rounded-lg px-3 py-1.5 hover:bg-indigo-50 hover:text-ink">Résumé</a>
+          <a href="https://forms.gle/zZBgGhY8aJ1Q6qj3A" class="rounded-lg bg-ink px-3.5 py-1.5 text-white hover:bg-indigo-800">Hire me</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="relative overflow-hidden pt-28 pb-16 lg:pt-32 lg:pb-24">
+        <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+          <div class="blob absolute -top-24 -left-24 h-96 w-96 rounded-full bg-indigo-400"></div>
+          <div class="blob absolute top-40 right-0 h-96 w-96 rounded-full bg-pink-300"></div>
+          <div class="blob absolute bottom-0 left-1/3 h-72 w-72 rounded-full bg-purple-300"></div>
+        </div>
+
+        <div class="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2">
+          <div class="reveal">
+            <p class="inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-white/70 px-3 py-1 text-sm font-medium text-indigo-700">
+              <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+              Solution Architect · Full-Stack Engineer
+            </p>
+            <h1 class="mt-6 font-display text-5xl font-semibold leading-[1.05] text-ink sm:text-6xl lg:text-7xl">
+              Hello, I'm<br /><span class="grad-text">Kaushik Sundar</span>
+            </h1>
+            <p class="mt-6 max-w-xl text-lg leading-relaxed sm:text-xl">
+              I design cloud systems that scale gracefully and build the
+              products that run on them, from the first line of
+              infrastructure code to the last pixel on screen.
+            </p>
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a href="https://forms.gle/zZBgGhY8aJ1Q6qj3A" class="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 px-6 py-3 font-medium text-white shadow-lg shadow-indigo-500/25 transition hover:-translate-y-0.5 hover:shadow-xl">
+                Hire me
+                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.64l-3.97-3.97a.75.75 0 1 1 1.06-1.06l5.25 5.25a.75.75 0 0 1 0 1.06l-5.25 5.25a.75.75 0 1 1-1.06-1.06l3.97-3.97H3.75A.75.75 0 0 1 3 10Z" clip-rule="evenodd" /></svg>
+              </a>
+              <a href="/Kaushik_Sundar_CV.pdf" class="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white/80 px-6 py-3 font-medium text-ink transition hover:-translate-y-0.5 hover:border-indigo-300">
+                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10.75 2.75a.75.75 0 0 0-1.5 0v8.614L6.295 8.235a.75.75 0 1 0-1.09 1.03l4.25 4.5a.75.75 0 0 0 1.09 0l4.25-4.5a.75.75 0 0 0-1.09-1.03l-2.955 3.129V2.75Z" /><path d="M3.5 12.75a.75.75 0 0 0-1.5 0v2.5A2.75 2.75 0 0 0 4.75 18h10.5A2.75 2.75 0 0 0 18 15.25v-2.5a.75.75 0 0 0-1.5 0v2.5c0 .69-.56 1.25-1.25 1.25H4.75c-.69 0-1.25-.56-1.25-1.25v-2.5Z" /></svg>
+                Résumé
+              </a>
             </div>
-            <!-- <div class="mt-8 grid gap-0.5">
-              <div class="text-center mx-auto">
-                <img
-                  class="rounded-full text-center w-56 h-56"
-                  width="200"
-                  height="200"
-                  src="./assets/Kaushik Sundar.png"
-                />
-              </div>
-            </div> -->
+            <div class="mt-8 flex items-center gap-3">
+              <a href="https://github.com/kaushik-xs" title="GitHub" class="grid h-11 w-11 place-items-center rounded-full bg-white shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:ring-indigo-300">
+                <img width="24" height="24" src="./assets/profile_logos/600px-Octicons-mark-github.png" alt="GitHub" />
+              </a>
+              <span title="Stack Overflow" class="grid h-11 w-11 place-items-center rounded-full bg-white shadow-sm ring-1 ring-slate-200">
+                <img width="24" height="24" src="./assets/profile_logos/512px-Stack_Overflow_icon.png" alt="Stack Overflow" />
+              </span>
+              <span title="Hacker profile" class="grid h-11 w-11 place-items-center rounded-full bg-white shadow-sm ring-1 ring-slate-200">
+                <img width="24" height="24" src="./assets/profile_logos/hacker.png" alt="Hacker profile" />
+              </span>
+              <a href="https://www.worldcubeassociation.org/persons/2009SUND02" title="World Cube Association" class="grid h-11 w-11 place-items-center rounded-full bg-white shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:ring-indigo-300">
+                <img width="24" height="24" src="./assets/profile_logos/1280px-World_Cube_Association.png" alt="World Cube Association" />
+              </a>
+              <a href="https://registry.terraform.io/namespaces/kaushik-xs" title="Terraform Registry" class="grid h-11 w-11 place-items-center rounded-full bg-white shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:ring-indigo-300">
+                <img width="24" height="24" src="./assets/profile_logos/file_type_terraform_icon_130125.png" alt="Terraform Registry" />
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero illustration: cloud-to-metal architecture -->
+          <div class="reveal">
+            <svg viewBox="0 0 560 500" class="mx-auto w-full max-w-xl" role="img" aria-label="Illustration of a cloud connected to servers and a database on an isometric platform">
+              <defs>
+                <linearGradient id="g-cloud" x1="190" y1="60" x2="360" y2="160" gradientUnits="userSpaceOnUse">
+                  <stop offset="0" stop-color="#818cf8" />
+                  <stop offset="0.55" stop-color="#c084fc" />
+                  <stop offset="1" stop-color="#f472b6" />
+                </linearGradient>
+                <radialGradient id="g-halo" cx="0.5" cy="0.5" r="0.5">
+                  <stop offset="0" stop-color="#e0e7ff" />
+                  <stop offset="1" stop-color="#e0e7ff" stop-opacity="0" />
+                </radialGradient>
+                <filter id="f-shadow" x="-20%" y="-20%" width="140%" height="150%">
+                  <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#312e81" flood-opacity="0.14" />
+                </filter>
+                <!-- One isometric server unit: 56×56 footprint, 26 tall -->
+                <g id="srv">
+                  <g transform="matrix(0.866 0.5 0 1 0 28)">
+                    <rect width="56" height="26" fill="#818cf8" stroke="#4338ca" stroke-opacity=".25" />
+                    <rect x="8" y="10" width="26" height="5" rx="2.5" fill="#6366f1" />
+                  </g>
+                  <g transform="matrix(0.866 -0.5 0 1 48.5 56)">
+                    <rect width="56" height="26" fill="#6366f1" stroke="#312e81" stroke-opacity=".25" />
+                    <rect x="6" y="10" width="26" height="5" rx="2.5" fill="#4338ca" />
+                    <circle class="blink" cx="40" cy="12.5" r="2.6" fill="#34d399" />
+                    <circle cx="48" cy="12.5" r="2.6" fill="#fbbf24" />
+                  </g>
+                  <g transform="matrix(0.866 -0.5 0.866 0.5 0 28)">
+                    <rect width="56" height="56" fill="#c7d2fe" stroke="#6366f1" stroke-opacity=".3" />
+                  </g>
+                </g>
+              </defs>
+
+              <circle cx="280" cy="260" r="240" fill="url(#g-halo)" />
+              <ellipse class="spin-slow" cx="280" cy="250" rx="250" ry="210" fill="none" stroke="#c7d2fe" stroke-width="1.5" stroke-dasharray="3 9" />
+              <ellipse cx="280" cy="472" rx="190" ry="18" fill="#312e81" opacity=".1" />
+
+              <!-- Platform -->
+              <polygon points="107,340 280,440 280,454 107,354" fill="#c7d2fe" />
+              <polygon points="280,440 453,340 453,354 280,454" fill="#a5b4fc" />
+              <polygon points="107,340 280,240 453,340 280,440" fill="#ffffff" />
+              <g transform="matrix(0.866 -0.5 0.866 0.5 107 340)" stroke="#e0e7ff" stroke-width="1.2">
+                <path d="M50 0v200M100 0v200M150 0v200M0 50h200M0 100h200M0 150h200" />
+              </g>
+
+              <!-- Flow lines from the cloud -->
+              <g fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 6">
+                <path class="flow" d="M240 158C240 230 216 255 216 318" />
+                <path class="flow" d="M282 160 284 240" />
+                <path class="flow" d="M318 158C320 220 346 240 346 288" />
+              </g>
+
+              <!-- Back stack (3 units) -->
+              <use href="#srv" transform="translate(237 267)" />
+              <use href="#srv" transform="translate(237 241)" />
+              <use href="#srv" transform="translate(237 215)" />
+
+              <!-- Database -->
+              <path d="M304 296v44a42 24 0 0 0 84 0v-44" fill="#ec4899" />
+              <path d="M304 311a42 24 0 0 0 84 0M304 326a42 24 0 0 0 84 0" fill="none" stroke="#be185d" stroke-opacity=".45" stroke-width="2" />
+              <ellipse cx="346" cy="296" rx="42" ry="24" fill="#fbcfe8" stroke="#db2777" stroke-opacity=".35" />
+
+              <!-- Front stack (2 units) -->
+              <use href="#srv" transform="translate(168 327)" />
+              <use href="#srv" transform="translate(168 301)" />
+
+              <!-- Cloud -->
+              <g class="float">
+                <g fill="url(#g-cloud)" filter="url(#f-shadow)">
+                  <circle cx="230" cy="128" r="30" />
+                  <circle cx="275" cy="104" r="44" />
+                  <circle cx="325" cy="122" r="34" />
+                  <rect x="200" y="118" width="156" height="42" rx="21" />
+                </g>
+                <path d="M258 128a8 8 0 0 1 16 0M290 128a8 8 0 0 1 16 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9" />
+                <path d="M274 140q8 7 16 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9" />
+              </g>
+
+              <!-- Terraform card -->
+              <g class="float-slow" filter="url(#f-shadow)">
+                <rect x="18" y="160" width="172" height="100" rx="12" fill="#1e1b4b" />
+                <circle cx="34" cy="176" r="4" fill="#f87171" />
+                <circle cx="47" cy="176" r="4" fill="#fbbf24" />
+                <circle cx="60" cy="176" r="4" fill="#34d399" />
+                <g font-family="JetBrains Mono, monospace" font-size="10.5">
+                  <text x="30" y="201" fill="#c7d2fe">$ terraform apply</text>
+                  <text x="30" y="218" fill="#a78bfa">+ module.network</text>
+                  <text x="30" y="233" fill="#f9a8d4">+ module.cluster</text>
+                  <text x="30" y="249" fill="#6ee7b7">✓ Apply complete!</text>
+                </g>
+              </g>
+
+              <!-- Monitoring card -->
+              <g class="float" filter="url(#f-shadow)">
+                <rect x="392" y="170" width="150" height="92" rx="12" fill="#fff" />
+                <text x="406" y="192" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#1e1b4b">Monitoring</text>
+                <circle class="blink" cx="527" cy="188" r="4" fill="#10b981" />
+                <path d="M406 248h122" stroke="#e2e8f0" />
+                <polyline points="406,236 422,228 436,232 450,214 466,220 480,204 496,210 512,196 528,200" fill="none" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                <polyline points="406,244 422,240 436,242 450,236 466,238 480,232 496,235 512,228 528,230" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </g>
+
+              <!-- Cube, a nod to speedcubing -->
+              <g class="float-slow">
+                <g class="js-cube" transform="translate(452 388) scale(.62)"></g>
+              </g>
+
+              <!-- Sparkles -->
+              <g fill="#f472b6">
+                <path d="M120 96l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" />
+                <path d="M470 98l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#818cf8" />
+                <circle cx="78" cy="330" r="5" fill="#fbbf24" />
+                <circle cx="520" cy="320" r="4" fill="#a78bfa" />
+              </g>
+            </svg>
           </div>
         </div>
-      </div>
-      <!-- End of intro block-->
+      </section>
 
-      <!-- Timeline Start -->
-      <div>
-        <iframe
-          src="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=1B80XCRwkHw_AvfI3aJsngqta1xQCVb80ooHqN89SkEA&font=Default&lang=en&initial_zoom=2&height=650"
-          width="100%"
-          height="650"
-          webkitallowfullscreen
-          mozallowfullscreen
-          allowfullscreen
-          frameborder="0"
-        ></iframe>
-      </div>
-      <!-- Timeline end-->
-
-      <!-- Start of Experience block-->
-      <div
-        class="mt-8 bg-white shadow overflow-hidden sm:rounded-md max-w-7xl mx-auto"
-      >
-        <div class="bg-white px-4 py-5 border-b border-gray-200 sm:px-6">
-          <h3 class="text-2xl leading-6 font-medium text-gray-900">
-            Skill Exposure
-          </h3>
-        </div>
-        <ul role="list" class="divide-y divide-gray-200">
-          <li>
-            <a href="#" class="block hover:bg-gray-50">
-              <div class="px-4 py-4 sm:px-6">
-                <div class="flex items-center justify-between">
-                  <p class="text-sm font-medium text-indigo-600 truncate">
-                    Technical Consultant @ Regere AI
-                  </p>
-                  <!-- <div class="ml-2 flex-shrink-0 flex">
-                    <p
-                      class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800"
-                    >
-                      Full-time
-                    </p>
-                  </div> -->
-                </div>
-                <div class="mt-2 sm:flex sm:justify-between">
-                  <div class="sm:flex">
-                    <p class="flex items-center text-sm text-gray-500">
-                      <!-- Heroicon name: solid/users -->
-                      <svg
-                        class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"
-                        />
-                      </svg>
-                      Engineering
-                    </p>
-                    <p
-                      class="mt-2 flex items-center text-sm text-gray-500 sm:mt-0 sm:ml-6"
-                    >
-                      <!-- Heroicon name: solid/users -->
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z"
-                          clip-rule="evenodd"
-                        />
-                      </svg>
-                      Manufacturing
-                    </p>
-                  </div>
-                  <div
-                    class="mt-2 flex items-center text-sm text-gray-500 sm:mt-0"
-                  >
-                    <!-- Heroicon name: solid/calendar -->
-                    <!-- <svg
-                      class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 20 20"
-                      fill="currentColor"
-                      aria-hidden="true"
-                    >
-                      <path
-                        fill-rule="evenodd"
-                        d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z"
-                        clip-rule="evenodd"
-                      />
-                    </svg> -->
-                    <!-- <p>
-                      <time datetime="2020-01-07">November 2021</time> -
-                      <time datetime="2020-01-07">Present</time>
-                    </p> -->
-                  </div>
-                </div>
-                <div class="mt-4">
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-green-100 text-green-800"
-                  >
-                    Architecture
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-yellow-100 text-yellow-800"
-                  >
-                    Product
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    ReactJS
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-red-100 text-red-800"
-                  >
-                    NodeJS
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-red-100 text-red-800"
-                  >
-                    Serverless
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    Terraform
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    AWS
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    DevOps
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    Vault
-                  </span>
-                </div>
+      <!-- About -->
+      <section id="about" class="relative py-20">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="grid gap-12 lg:grid-cols-5">
+            <div class="reveal lg:col-span-3">
+              <p class="text-sm font-semibold uppercase tracking-widest text-indigo-600">About me</p>
+              <h2 class="mt-3 font-display text-4xl font-semibold text-ink sm:text-5xl">A decade of building, a lifetime of learning</h2>
+              <div class="mt-6 space-y-5 text-lg leading-relaxed">
+                <p>
+                  I'm an architect and full-stack engineer who has spent more
+                  than ten years building scalable products for the web and
+                  mobile. I'm framework- and language-agnostic. On the front
+                  end I work with React and Angular, on the back end with Java
+                  and Node.js, and I also build the cloud infrastructure that
+                  holds it all together.
+                </p>
+                <p>
+                  My work has taken me across <strong class="font-semibold text-ink">Telecom, Agri-Tech, Manufacturing and
+                  Education</strong>. Each domain brought its own problems, and
+                  each taught me new ways to solve them. Along the way I've
+                  found real joy in mentoring developers and in building teams
+                  where knowledge is shared freely.
+                </p>
+                <p>
+                  I'm grateful for the road so far, and excited for whatever
+                  the ever-changing world of technology brings next.
+                </p>
               </div>
-            </a>
-          </li>
-
-          <li>
-            <a href="#" class="block hover:bg-gray-50">
-              <div class="px-4 py-4 sm:px-6">
-                <div class="flex items-center justify-between">
-                  <p class="text-sm font-medium text-indigo-600 truncate">
-                    Platform Optimisation Manager @ XSEED Education
-                  </p>
-                  <!-- <div class="ml-2 flex-shrink-0 flex">
-                    <p
-                      class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800"
-                    >
-                      Full-time
-                    </p>
-                  </div> -->
-                </div>
-                <div class="mt-2 sm:flex sm:justify-between">
-                  <div class="sm:flex">
-                    <p class="flex items-center text-sm text-gray-500">
-                      <!-- Heroicon name: solid/users -->
-                      <svg
-                        class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"
-                        />
-                      </svg>
-                      Engineering
-                    </p>
-                    <p
-                      class="mt-2 flex items-center text-sm text-gray-500 sm:mt-0 sm:ml-6"
-                    >
-                      <!-- Heroicon name: solid/users -->
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z"
-                          clip-rule="evenodd"
-                        />
-                      </svg>
-                      Education
-                    </p>
-                  </div>
-                  <div
-                    class="mt-2 flex items-center text-sm text-gray-500 sm:mt-0"
-                  >
-                    <!-- Heroicon name: solid/calendar -->
-                    <!-- <svg
-                      class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 20 20"
-                      fill="currentColor"
-                      aria-hidden="true"
-                    >
-                      <path
-                        fill-rule="evenodd"
-                        d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z"
-                        clip-rule="evenodd"
-                      />
-                    </svg>
-                    <p>
-                      <time datetime="2020-01-07">October 2020</time> -
-                      <time datetime="2020-01-07">December 2021</time>
-                    </p> -->
-                  </div>
-                </div>
-                <div class="mt-4">
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-green-100 text-green-800"
-                  >
-                    Architecture
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-yellow-100 text-yellow-800"
-                  >
-                    Product
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-purple-100 text-purple-800"
-                  >
-                    Scrum
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-red-100 text-red-800"
-                  >
-                    Django
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    Terraform
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    DevOps
-                  </span>
-                </div>
-              </div>
-            </a>
-          </li>
-
-          <li>
-            <a href="#" class="block hover:bg-gray-50">
-              <div class="px-4 py-4 sm:px-6">
-                <div class="flex items-center justify-between">
-                  <p class="text-sm font-medium text-indigo-600 truncate">
-                    Senior Product Executive @ XSEED Education
-                  </p>
-                  <!-- <div class="ml-2 flex-shrink-0 flex">
-                    <p
-                      class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800"
-                    >
-                      Full-time
-                    </p>
-                  </div> -->
-                </div>
-                <div class="mt-2 sm:flex sm:justify-between">
-                  <div class="sm:flex">
-                    <p class="flex items-center text-sm text-gray-500">
-                      <!-- Heroicon name: solid/users -->
-                      <svg
-                        class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"
-                        />
-                      </svg>
-                      Engineering
-                    </p>
-                    <p
-                      class="mt-2 flex items-center text-sm text-gray-500 sm:mt-0 sm:ml-6"
-                    >
-                      <!-- Heroicon name: solid/users -->
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z"
-                          clip-rule="evenodd"
-                        />
-                      </svg>
-                      Education
-                    </p>
-                  </div>
-                  <div
-                    class="mt-2 flex items-center text-sm text-gray-500 sm:mt-0"
-                  >
-                    <!-- Heroicon name: solid/calendar -->
-                    <!-- <svg
-                      class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 20 20"
-                      fill="currentColor"
-                      aria-hidden="true"
-                    >
-                      <path
-                        fill-rule="evenodd"
-                        d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z"
-                        clip-rule="evenodd"
-                      />
-                    </svg>
-                    <p>
-                      <time datetime="2020-01-07">December 2018</time> -
-                      <time datetime="2020-01-07">October 2020</time>
-                    </p> -->
-                  </div>
-                </div>
-                <div class="mt-4">
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-green-100 text-green-800"
-                  >
-                    Architecture
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-yellow-100 text-yellow-800"
-                  >
-                    Product
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    VueJS
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-red-100 text-red-800"
-                  >
-                    Flutter
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-red-100 text-red-800"
-                  >
-                    NodeJS
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-purple-100 text-purple-800"
-                  >
-                    GraphQL
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-orange-100 text-orange-800"
-                  >
-                    MongoDB
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    Terraform
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    Google Cloud
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    DevOps
-                  </span>
-                </div>
-              </div>
-            </a>
-          </li>
-
-          <li>
-            <a href="#" class="block hover:bg-gray-50">
-              <div class="px-4 py-4 sm:px-6">
-                <div class="flex items-center justify-between">
-                  <p class="text-sm font-medium text-indigo-600 truncate">
-                    Senior Product Hacker @ Report Bee
-                  </p>
-                  <!-- <div class="ml-2 flex-shrink-0 flex">
-                    <p
-                      class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800"
-                    >
-                      Full-time
-                    </p>
-                  </div> -->
-                </div>
-                <div class="mt-2 sm:flex sm:justify-between">
-                  <div class="sm:flex">
-                    <p class="flex items-center text-sm text-gray-500">
-                      <!-- Heroicon name: solid/users -->
-                      <svg
-                        class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"
-                        />
-                      </svg>
-                      Engineering
-                    </p>
-                    <p
-                      class="mt-2 flex items-center text-sm text-gray-500 sm:mt-0 sm:ml-6"
-                    >
-                      <!-- Heroicon name: solid/users -->
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z"
-                          clip-rule="evenodd"
-                        />
-                      </svg>
-                      Education
-                    </p>
-                  </div>
-                  <div
-                    class="mt-2 flex items-center text-sm text-gray-500 sm:mt-0"
-                  >
-                    <!-- Heroicon name: solid/calendar -->
-                    <!-- <svg
-                      class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 20 20"
-                      fill="currentColor"
-                      aria-hidden="true"
-                    >
-                      <path
-                        fill-rule="evenodd"
-                        d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z"
-                        clip-rule="evenodd"
-                      />
-                    </svg>
-                    <p>
-                      <time datetime="2020-01-14">September 2016</time> -
-                      <time datetime="2020-01-14">December 2018</time>
-                    </p> -->
-                  </div>
-                </div>
-                <div class="mt-4">
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-green-100 text-green-800"
-                  >
-                    Architecture
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-yellow-100 text-yellow-800"
-                  >
-                    Product
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-purple-100 text-purple-800"
-                  >
-                    Flutter
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-purple-100 text-purple-800"
-                  >
-                    Python
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-red-100 text-red-800"
-                  >
-                    NodeJS
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-red-100 text-red-800"
-                  >
-                    MySQL
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    Chef
-                  </span>
-
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    Google Cloud
-                  </span>
-                </div>
-              </div>
-            </a>
-          </li>
-
-          <li>
-            <a href="#" class="block hover:bg-gray-50">
-              <div class="px-4 py-4 sm:px-6">
-                <div class="flex items-center justify-between">
-                  <p class="text-sm font-medium text-indigo-600 truncate">
-                    Junior Product Hacker @ Report Bee
-                  </p>
-                  <!-- <div class="ml-2 flex-shrink-0 flex">
-                    <p
-                      class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800"
-                    >
-                      Full-time
-                    </p>
-                  </div> -->
-                </div>
-                <div class="mt-2 sm:flex sm:justify-between">
-                  <div class="sm:flex">
-                    <p class="flex items-center text-sm text-gray-500">
-                      <!-- Heroicon name: solid/users -->
-                      <svg
-                        class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"
-                        />
-                      </svg>
-                      Engineering
-                    </p>
-                    <p
-                      class="mt-2 flex items-center text-sm text-gray-500 sm:mt-0 sm:ml-6"
-                    >
-                      <!-- Heroicon name: solid/users -->
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z"
-                          clip-rule="evenodd"
-                        />
-                      </svg>
-                      Education
-                    </p>
-                  </div>
-                  <div
-                    class="mt-2 flex items-center text-sm text-gray-500 sm:mt-0"
-                  >
-                    <!-- Heroicon name: solid/calendar -->
-                    <!-- <svg
-                      class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 20 20"
-                      fill="currentColor"
-                      aria-hidden="true"
-                    >
-                      <path
-                        fill-rule="evenodd"
-                        d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z"
-                        clip-rule="evenodd"
-                      />
-                    </svg>
-                    <p>
-                      <time datetime="2020-01-14">September 2015</time> -
-                      <time datetime="2020-01-14">August 2016</time>
-                    </p> -->
-                  </div>
-                </div>
-                <div class="mt-4">
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-indigo-100 text-indigo-800"
-                  >
-                    ReactJS
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-red-100 text-red-800"
-                  >
-                    JQuery
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-red-100 text-red-800"
-                  >
-                    Ruby on Rails
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-orange-100 text-orange-800"
-                  >
-                    MySQL
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-orange-100 text-orange-800"
-                  >
-                    Postgres
-                  </span>
-                </div>
-              </div>
-            </a>
-          </li>
-
-          <li>
-            <a href="#" class="block hover:bg-gray-50">
-              <div class="px-4 py-4 sm:px-6">
-                <div class="flex items-center justify-between">
-                  <p class="text-sm font-medium text-indigo-600 truncate">
-                    Assisstant System Engineer @ Tata Consultancy Services
-                  </p>
-                  <!-- <div class="ml-2 flex-shrink-0 flex">
-                    <p
-                      class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800"
-                    >
-                      Full-time
-                    </p>
-                  </div> -->
-                </div>
-                <div class="mt-2 sm:flex sm:justify-between">
-                  <div class="sm:flex">
-                    <p class="flex items-center text-sm text-gray-500">
-                      <!-- Heroicon name: solid/users -->
-                      <svg
-                        class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"
-                        />
-                      </svg>
-                      Engineering
-                    </p>
-                    <p
-                      class="mt-2 flex items-center text-sm text-gray-500 sm:mt-0 sm:ml-6"
-                    >
-                      <!-- Heroicon name: solid/users -->
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                      >
-                        <path
-                          fill-rule="evenodd"
-                          d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z"
-                          clip-rule="evenodd"
-                        />
-                      </svg>
-                      Telecom
-                    </p>
-                  </div>
-                  <div
-                    class="mt-2 flex items-center text-sm text-gray-500 sm:mt-0"
-                  >
-                    <!-- Heroicon name: solid/calendar -->
-                    <!-- <svg
-                      class="flex-shrink-0 mr-1.5 h-5 w-5 text-gray-400"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 20 20"
-                      fill="currentColor"
-                      aria-hidden="true"
-                    >
-                      <path
-                        fill-rule="evenodd"
-                        d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z"
-                        clip-rule="evenodd"
-                      />
-                    </svg>
-                    <p>
-                      <time datetime="2020-01-14">January 2014</time> -
-                      <time datetime="2020-01-14">August 2015</time>
-                    </p> -->
-                  </div>
-                </div>
-                <div class="mt-4">
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-red-100 text-red-800"
-                  >
-                    Java
-                  </span>
-                  <span
-                    class="inline-flex items-center px-2.5 py-0.5 rounded-md text-sm font-medium bg-red-100 text-red-800"
-                  >
-                    JUnit
-                  </span>
-                </div>
-              </div>
-            </a>
-          </li>
-        </ul>
-      </div>
-
-      <div class="bg-white">
-        <div class="max-w-7xl mt-8 mx-auto py-12 px-4 sm:px-6 lg:py-16 lg:px-8">
-          <div class="lg:grid lg:grid-cols-2 lg:gap-8 lg:items-center">
-            <div>
-              <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
-                Solution Architect
-              </h2>
-              <p class="mt-3 max-w-3xl text-lg text-gray-500">
-                Have built cost efficient and scalable solutions extensively
-                with microservice architectures that are hosted on Cloud
-                providers or bare metal servers. Have 6+ years experience in
-                maintaining the infrastructure as a code, setting up monitoring
-                and logging systems.
-              </p>
-              <!-- <div class="mt-8 sm:flex">
-              <div class="rounded-md shadow">
-                <a href="#" class="flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700"> Create Account </a>
-              </div>
-              <div class="mt-3 sm:mt-0 sm:ml-3">
-                <a href="#" class="flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-indigo-700 bg-indigo-100 hover:bg-indigo-200"> Contact Us </a>
-              </div>
-            </div> -->
             </div>
-            <div
-              class="mt-8 grid grid-cols-2 gap-0.5 md:grid-cols-3 lg:mt-0 lg:grid-cols-2"
-            >
-              <div class="col-span-1 flex justify-center py-8 px-8 bg-gray-50">
-                <img class="max-h-12" src="./assets/gcloud.png" alt="gcloud" />
+
+            <div class="reveal grid grid-cols-3 gap-3 self-center lg:col-span-2 lg:grid-cols-1">
+              <div class="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200/70">
+                <p class="font-display text-4xl font-semibold grad-text">10+</p>
+                <p class="mt-1 text-sm">years building software</p>
               </div>
-              <div class="col-span-1 flex justify-center py-8 px-8 bg-gray-50">
-                <img
-                  class="max-h-12"
-                  src="./assets/Terraform_PrimaryLogo_Color_RGB.png"
-                  alt="Terraform"
-                />
+              <div class="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200/70">
+                <p class="font-display text-4xl font-semibold grad-text">6+</p>
+                <p class="mt-1 text-sm">years of infrastructure as code</p>
               </div>
-              <div class="col-span-1 flex justify-center py-8 px-8 bg-gray-50">
-                <img
-                  class="max-h-12"
-                  src="./assets/512px-Amazon_Web_Services_Logo.png"
-                  alt="AWS"
-                />
+              <div class="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200/70">
+                <p class="font-display text-4xl font-semibold grad-text">4</p>
+                <p class="mt-1 text-sm">industries served</p>
               </div>
-              <div class="col-span-1 flex justify-center py-8 px-8 bg-gray-50">
-                <img
-                  class="max-h-12"
-                  src="./assets/Vault_PrimaryLogo_Color_RGB.png"
-                  alt="Vault"
-                />
+            </div>
+          </div>
+
+          <!-- Industries -->
+          <div class="mt-16 grid grid-cols-2 gap-4 lg:grid-cols-4">
+            <div class="reveal group rounded-2xl bg-gradient-to-br from-sky-50 to-white p-6 ring-1 ring-sky-100 transition hover:-translate-y-1 hover:shadow-lg">
+              <svg class="h-12 w-12 text-sky-600" aria-hidden="true"><use href="#ic-telecom" /></svg>
+              <h3 class="mt-4 font-display text-xl font-semibold text-ink">Telecom</h3>
+              <p class="mt-1 text-sm">Where my career began</p>
+            </div>
+            <div class="reveal group rounded-2xl bg-gradient-to-br from-emerald-50 to-white p-6 ring-1 ring-emerald-100 transition hover:-translate-y-1 hover:shadow-lg">
+              <svg class="h-12 w-12 text-emerald-600" aria-hidden="true"><use href="#ic-agri" /></svg>
+              <h3 class="mt-4 font-display text-xl font-semibold text-ink">Agri-Tech</h3>
+              <p class="mt-1 text-sm">Technology for agriculture</p>
+            </div>
+            <div class="reveal group rounded-2xl bg-gradient-to-br from-amber-50 to-white p-6 ring-1 ring-amber-100 transition hover:-translate-y-1 hover:shadow-lg">
+              <svg class="h-12 w-12 text-amber-600" aria-hidden="true"><use href="#ic-mfg" /></svg>
+              <h3 class="mt-4 font-display text-xl font-semibold text-ink">Manufacturing</h3>
+              <p class="mt-1 text-sm">Software for industry</p>
+            </div>
+            <div class="reveal group rounded-2xl bg-gradient-to-br from-pink-50 to-white p-6 ring-1 ring-pink-100 transition hover:-translate-y-1 hover:shadow-lg">
+              <svg class="h-12 w-12 text-pink-600" aria-hidden="true"><use href="#ic-edu" /></svg>
+              <h3 class="mt-4 font-display text-xl font-semibold text-ink">Education</h3>
+              <p class="mt-1 text-sm">Platforms for learning</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Journey -->
+      <section id="journey" class="relative bg-white py-20">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="reveal mx-auto max-w-2xl text-center">
+            <p class="text-sm font-semibold uppercase tracking-widest text-indigo-600">Career journey</p>
+            <h2 class="mt-3 font-display text-4xl font-semibold text-ink sm:text-5xl">Six roles, one thread</h2>
+            <p class="mt-4 text-lg">From writing Java at a global IT firm to architecting platforms end
+              to end, every role has added a new layer to the stack.</p>
+            <div class="mt-6 flex flex-wrap justify-center gap-2 text-xs">
+              <span class="chip t-practice">Practice</span>
+              <span class="chip t-front">Front end &amp; mobile</span>
+              <span class="chip t-back">Back end</span>
+              <span class="chip t-data">Data</span>
+              <span class="chip t-cloud">Cloud &amp; infra</span>
+            </div>
+          </div>
+
+          <div class="relative mt-14">
+            <!-- spine -->
+            <div class="absolute left-5 top-0 h-full w-0.5 bg-gradient-to-b from-indigo-400 via-purple-400 to-pink-400 md:left-1/2 md:-translate-x-1/2" aria-hidden="true"></div>
+          <ol class="relative space-y-8 md:space-y-0">
+
+            <li class="reveal relative pl-14 md:grid md:grid-cols-2 md:gap-16 md:pl-0 md:pb-10">
+              <span class="absolute left-0 top-4 grid h-10 w-10 place-items-center rounded-full bg-amber-500 text-white ring-4 ring-white md:left-1/2 md:-translate-x-1/2"><svg class="h-6 w-6"><use href="#ic-mfg" /></svg></span>
+              <div class="rounded-2xl bg-cream p-6 ring-1 ring-slate-200/70 md:text-right">
+                <p class="text-xs font-semibold uppercase tracking-widest text-amber-600">Manufacturing</p>
+                <h3 class="mt-1 font-display text-2xl font-semibold text-ink">Technical Consultant</h3>
+                <p class="font-medium text-indigo-600">Regere AI</p>
+                <div class="mt-4 flex flex-wrap gap-1.5 md:justify-end">
+                  <span class="chip t-practice">Architecture</span><span class="chip t-practice">Product</span><span class="chip t-practice">DevOps</span><span class="chip t-front">ReactJS</span><span class="chip t-back">NodeJS</span><span class="chip t-cloud">Serverless</span><span class="chip t-cloud">Terraform</span><span class="chip t-cloud">AWS</span><span class="chip t-cloud">Vault</span>
+                </div>
               </div>
-              <div class="col-span-1 flex justify-center py-8 px-8 bg-gray-50">
-                <img
-                  class="max-h-12"
-                  src="./assets/kubernetes-horizontal-color.png"
-                  alt="StaticKit"
-                />
+            </li>
+
+            <li class="reveal relative pl-14 md:grid md:grid-cols-2 md:gap-16 md:pl-0 md:pb-10">
+              <span class="absolute left-0 top-4 grid h-10 w-10 place-items-center rounded-full bg-pink-500 text-white ring-4 ring-white md:left-1/2 md:-translate-x-1/2"><svg class="h-6 w-6"><use href="#ic-edu" /></svg></span>
+              <div class="rounded-2xl bg-cream p-6 ring-1 ring-slate-200/70 md:col-start-2">
+                <p class="text-xs font-semibold uppercase tracking-widest text-pink-600">Education</p>
+                <h3 class="mt-1 font-display text-2xl font-semibold text-ink">Platform Optimisation Manager</h3>
+                <p class="font-medium text-indigo-600">XSEED Education</p>
+                <div class="mt-4 flex flex-wrap gap-1.5">
+                  <span class="chip t-practice">Architecture</span><span class="chip t-practice">Product</span><span class="chip t-practice">Scrum</span><span class="chip t-practice">DevOps</span><span class="chip t-back">Django</span><span class="chip t-cloud">Terraform</span>
+                </div>
               </div>
-              <div class="col-span-1 flex justify-center py-8 px-8 bg-gray-50">
-                <img
-                  class="max-h-12"
-                  src="./assets/unzip-centos.png"
-                  alt="Statamic"
-                />
+            </li>
+
+            <li class="reveal relative pl-14 md:grid md:grid-cols-2 md:gap-16 md:pl-0 md:pb-10">
+              <span class="absolute left-0 top-4 grid h-10 w-10 place-items-center rounded-full bg-pink-500 text-white ring-4 ring-white md:left-1/2 md:-translate-x-1/2"><svg class="h-6 w-6"><use href="#ic-edu" /></svg></span>
+              <div class="rounded-2xl bg-cream p-6 ring-1 ring-slate-200/70 md:text-right">
+                <p class="text-xs font-semibold uppercase tracking-widest text-pink-600">Education</p>
+                <h3 class="mt-1 font-display text-2xl font-semibold text-ink">Senior Product Executive</h3>
+                <p class="font-medium text-indigo-600">XSEED Education</p>
+                <div class="mt-4 flex flex-wrap gap-1.5 md:justify-end">
+                  <span class="chip t-practice">Architecture</span><span class="chip t-practice">Product</span><span class="chip t-practice">DevOps</span><span class="chip t-front">VueJS</span><span class="chip t-front">Flutter</span><span class="chip t-back">NodeJS</span><span class="chip t-back">GraphQL</span><span class="chip t-data">MongoDB</span><span class="chip t-cloud">Terraform</span><span class="chip t-cloud">Google Cloud</span>
+                </div>
+              </div>
+            </li>
+
+            <li class="reveal relative pl-14 md:grid md:grid-cols-2 md:gap-16 md:pl-0 md:pb-10">
+              <span class="absolute left-0 top-4 grid h-10 w-10 place-items-center rounded-full bg-purple-500 text-white ring-4 ring-white md:left-1/2 md:-translate-x-1/2"><svg class="h-6 w-6"><use href="#ic-edu" /></svg></span>
+              <div class="rounded-2xl bg-cream p-6 ring-1 ring-slate-200/70 md:col-start-2">
+                <p class="text-xs font-semibold uppercase tracking-widest text-purple-600">Education</p>
+                <h3 class="mt-1 font-display text-2xl font-semibold text-ink">Senior Product Hacker</h3>
+                <p class="font-medium text-indigo-600">Report Bee</p>
+                <div class="mt-4 flex flex-wrap gap-1.5">
+                  <span class="chip t-practice">Architecture</span><span class="chip t-practice">Product</span><span class="chip t-front">Flutter</span><span class="chip t-back">Python</span><span class="chip t-back">NodeJS</span><span class="chip t-data">MySQL</span><span class="chip t-cloud">Chef</span><span class="chip t-cloud">Google Cloud</span>
+                </div>
+              </div>
+            </li>
+
+            <li class="reveal relative pl-14 md:grid md:grid-cols-2 md:gap-16 md:pl-0 md:pb-10">
+              <span class="absolute left-0 top-4 grid h-10 w-10 place-items-center rounded-full bg-purple-500 text-white ring-4 ring-white md:left-1/2 md:-translate-x-1/2"><svg class="h-6 w-6"><use href="#ic-edu" /></svg></span>
+              <div class="rounded-2xl bg-cream p-6 ring-1 ring-slate-200/70 md:text-right">
+                <p class="text-xs font-semibold uppercase tracking-widest text-purple-600">Education</p>
+                <h3 class="mt-1 font-display text-2xl font-semibold text-ink">Junior Product Hacker</h3>
+                <p class="font-medium text-indigo-600">Report Bee</p>
+                <div class="mt-4 flex flex-wrap gap-1.5 md:justify-end">
+                  <span class="chip t-front">ReactJS</span><span class="chip t-front">JQuery</span><span class="chip t-back">Ruby on Rails</span><span class="chip t-data">MySQL</span><span class="chip t-data">Postgres</span>
+                </div>
+              </div>
+            </li>
+
+            <li class="reveal relative pl-14 md:grid md:grid-cols-2 md:gap-16 md:pl-0">
+              <span class="absolute left-0 top-4 grid h-10 w-10 place-items-center rounded-full bg-sky-500 text-white ring-4 ring-white md:left-1/2 md:-translate-x-1/2"><svg class="h-6 w-6"><use href="#ic-telecom" /></svg></span>
+              <div class="rounded-2xl bg-cream p-6 ring-1 ring-slate-200/70 md:col-start-2">
+                <p class="text-xs font-semibold uppercase tracking-widest text-sky-600">Telecom · Where it began</p>
+                <h3 class="mt-1 font-display text-2xl font-semibold text-ink">Assistant System Engineer</h3>
+                <p class="font-medium text-indigo-600">Tata Consultancy Services</p>
+                <div class="mt-4 flex flex-wrap gap-1.5">
+                  <span class="chip t-back">Java</span><span class="chip t-back">JUnit</span>
+                </div>
+              </div>
+            </li>
+          </ol>
+          </div>
+
+          <!-- Interactive timeline -->
+          <div class="reveal mt-20">
+            <div class="text-center">
+              <h3 class="font-display text-3xl font-semibold text-ink">Explore the full timeline</h3>
+              <p class="mt-2">Milestones, projects and moments along the way.</p>
+            </div>
+            <div class="mt-8 overflow-hidden rounded-3xl bg-white shadow-xl shadow-indigo-900/5 ring-1 ring-slate-200">
+              <div class="flex items-center gap-1.5 border-b border-slate-200 bg-slate-50 px-4 py-3" aria-hidden="true">
+                <span class="h-3 w-3 rounded-full bg-red-400"></span>
+                <span class="h-3 w-3 rounded-full bg-amber-400"></span>
+                <span class="h-3 w-3 rounded-full bg-emerald-400"></span>
+              </div>
+              <iframe
+                title="Interactive career timeline"
+                loading="lazy"
+                src="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=1B80XCRwkHw_AvfI3aJsngqta1xQCVb80ooHqN89SkEA&font=Default&lang=en&initial_zoom=2&height=650"
+                width="100%"
+                height="650"
+                webkitallowfullscreen
+                mozallowfullscreen
+                allowfullscreen
+                frameborder="0"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Architecture -->
+      <section id="architecture" class="relative overflow-hidden py-20">
+        <div class="mx-auto max-w-6xl px-4 sm:px-6">
+          <div class="grid items-center gap-12 lg:grid-cols-2">
+            <div class="reveal">
+              <p class="text-sm font-semibold uppercase tracking-widest text-indigo-600">What I do best</p>
+              <h2 class="mt-3 font-display text-4xl font-semibold text-ink sm:text-5xl">Solution Architect</h2>
+              <p class="mt-5 text-lg leading-relaxed">
+                I design scalable, cost-efficient systems built on
+                microservice architectures, running on major cloud providers
+                or on bare-metal servers. I've spent more than six years
+                managing infrastructure as code, so the platforms I build are
+                reproducible and easy to operate, with monitoring and logging
+                in place from day one.
+              </p>
+              <ul class="mt-8 grid gap-4 sm:grid-cols-2">
+                <li class="flex gap-3">
+                  <span class="mt-1 grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-indigo-100 text-indigo-700">
+                    <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M3 4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4Zm8 0a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V4Zm-8 8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4Zm8 0a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-4Z" /></svg>
+                  </span>
+                  <span><strong class="font-semibold text-ink">Microservices</strong><br />on the cloud or on bare metal</span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-1 grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-purple-100 text-purple-700">
+                    <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M6.28 5.22a.75.75 0 0 1 0 1.06L2.56 10l3.72 3.72a.75.75 0 0 1-1.06 1.06L.97 10.53a.75.75 0 0 1 0-1.06l4.25-4.25a.75.75 0 0 1 1.06 0Zm7.44 0a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L17.44 10l-3.72-3.72a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" /></svg>
+                  </span>
+                  <span><strong class="font-semibold text-ink">Infrastructure as code</strong><br />versioned, reviewed, repeatable</span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-1 grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-pink-100 text-pink-700">
+                    <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M15.5 2A1.5 1.5 0 0 0 14 3.5v13a1.5 1.5 0 0 0 3 0v-13A1.5 1.5 0 0 0 15.5 2ZM9.5 6A1.5 1.5 0 0 0 8 7.5v9a1.5 1.5 0 0 0 3 0v-9A1.5 1.5 0 0 0 9.5 6ZM3.5 10A1.5 1.5 0 0 0 2 11.5v5a1.5 1.5 0 0 0 3 0v-5A1.5 1.5 0 0 0 3.5 10Z" /></svg>
+                  </span>
+                  <span><strong class="font-semibold text-ink">Observability</strong><br />monitoring and logging built in</span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-1 grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-emerald-100 text-emerald-700">
+                    <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M1 4a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4Zm12 4a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM4 9a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm13-1a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM1.75 14.5a.75.75 0 0 0 0 1.5c4.417 0 8.693.603 12.749 1.73 1.111.309 2.251-.512 2.251-1.696v-.784a.75.75 0 0 0-1.5 0v.784a.272.272 0 0 1-.35.25A49.043 49.043 0 0 0 1.75 14.5Z" clip-rule="evenodd" /></svg>
+                  </span>
+                  <span><strong class="font-semibold text-ink">Cost efficiency</strong><br />designed in, not bolted on</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Microservices illustration -->
+            <div class="reveal">
+              <svg viewBox="0 0 560 420" class="w-full" role="img" aria-label="Diagram of web and mobile clients reaching microservices through an API gateway inside a cluster">
+                <defs>
+                  <linearGradient id="g-gw" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#6366f1" />
+                    <stop offset="1" stop-color="#ec4899" />
+                  </linearGradient>
+                  <filter id="f-node" x="-30%" y="-30%" width="160%" height="180%">
+                    <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#312e81" flood-opacity="0.12" />
+                  </filter>
+                </defs>
+
+                <!-- Cluster boundary -->
+                <rect x="170" y="22" width="378" height="376" rx="28" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.5" stroke-dasharray="6 6" />
+                <text x="194" y="52" font-family="JetBrains Mono, monospace" font-size="12" fill="#6366f1">cluster</text>
+
+                <!-- Edges -->
+                <g fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 7">
+                  <path class="flow" d="M118 120C170 120 180 210 222 210" />
+                  <path class="flow" d="M118 300C170 300 180 210 222 210" />
+                  <path class="flow" d="M290 190C320 130 340 100 370 100" />
+                  <path class="flow" d="M310 210H370" />
+                  <path class="flow" d="M290 232C320 290 340 320 370 320" />
+                  <path class="flow" d="M450 210C470 210 470 150 478 150" />
+                  <path class="flow" d="M450 210C470 210 470 270 478 270" />
+                  <path class="flow" d="M450 320C470 320 470 270 478 270" />
+                </g>
+
+                <!-- Clients -->
+                <g filter="url(#f-node)" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1e1b4b">
+                  <rect x="12" y="92" width="106" height="56" rx="14" fill="#fff" />
+                  <rect x="28" y="108" width="28" height="22" rx="4" fill="none" stroke="#6366f1" stroke-width="2.2" />
+                  <path d="M28 114h28" stroke="#6366f1" stroke-width="2.2" />
+                  <text x="64" y="125">web</text>
+
+                  <rect x="12" y="272" width="106" height="56" rx="14" fill="#fff" />
+                  <rect x="32" y="284" width="18" height="30" rx="4" fill="none" stroke="#ec4899" stroke-width="2.2" />
+                  <path d="M38 309h6" stroke="#ec4899" stroke-width="2.2" stroke-linecap="round" />
+                  <text x="60" y="305">mobile</text>
+                </g>
+
+                <!-- Gateway -->
+                <g filter="url(#f-node)">
+                  <circle cx="266" cy="210" r="46" fill="url(#g-gw)" />
+                  <path d="M248 210h36M270 196l14 14-14 14" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                </g>
+                <text x="266" y="282" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1e1b4b">gateway</text>
+
+                <!-- Services -->
+                <g filter="url(#f-node)" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1e1b4b">
+                  <rect x="370" y="76" width="80" height="48" rx="12" fill="#fff" />
+                  <circle cx="388" cy="100" r="5" fill="#f59e0b" />
+                  <text x="400" y="105">auth</text>
+
+                  <rect x="370" y="186" width="80" height="48" rx="12" fill="#fff" />
+                  <circle cx="388" cy="210" r="5" fill="#6366f1" />
+                  <text x="400" y="215">api</text>
+
+                  <rect x="370" y="296" width="80" height="48" rx="12" fill="#fff" />
+                  <circle cx="388" cy="320" r="5" fill="#a855f7" />
+                  <text x="400" y="325">jobs</text>
+                </g>
+
+                <!-- Data -->
+                <g filter="url(#f-node)">
+                  <path d="M478 136v28a26 10 0 0 0 52 0v-28" fill="#10b981" />
+                  <ellipse cx="504" cy="136" rx="26" ry="10" fill="#6ee7b7" />
+                  <path d="M478 256v28a26 10 0 0 0 52 0v-28" fill="#ec4899" />
+                  <ellipse cx="504" cy="256" rx="26" ry="10" fill="#fbcfe8" />
+                </g>
+                <g font-family="JetBrains Mono, monospace" font-size="11" fill="#475569" text-anchor="middle">
+                  <text x="504" y="194">db</text>
+                  <text x="504" y="314">cache</text>
+                </g>
+
+                <!-- Logs strip -->
+                <g filter="url(#f-node)">
+                  <rect x="194" y="350" width="330" height="30" rx="10" fill="#1e1b4b" />
+                </g>
+                <g font-family="JetBrains Mono, monospace" font-size="11">
+                  <circle class="blink" cx="212" cy="365" r="4" fill="#34d399" />
+                  <text x="224" y="369" fill="#c7d2fe">logs · metrics · traces → all healthy</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Tooling logos -->
+          <div class="reveal mt-16">
+            <p class="text-center text-sm font-semibold uppercase tracking-widest text-slate-500">Platforms &amp; tools I build with</p>
+            <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+              <div class="flex h-24 items-center justify-center rounded-2xl bg-white px-6 ring-1 ring-slate-200/70 grayscale transition hover:grayscale-0 hover:shadow-md">
+                <img class="max-h-8" src="./assets/gcloud.png" alt="Google Cloud" />
+              </div>
+              <div class="flex h-24 items-center justify-center rounded-2xl bg-white px-6 ring-1 ring-slate-200/70 grayscale transition hover:grayscale-0 hover:shadow-md">
+                <img class="max-h-10" src="./assets/Terraform_PrimaryLogo_Color_RGB.png" alt="Terraform" />
+              </div>
+              <div class="flex h-24 items-center justify-center rounded-2xl bg-white px-6 ring-1 ring-slate-200/70 grayscale transition hover:grayscale-0 hover:shadow-md">
+                <img class="max-h-10" src="./assets/512px-Amazon_Web_Services_Logo.png" alt="AWS" />
+              </div>
+              <div class="flex h-24 items-center justify-center rounded-2xl bg-white px-6 ring-1 ring-slate-200/70 grayscale transition hover:grayscale-0 hover:shadow-md">
+                <img class="max-h-10" src="./assets/Vault_PrimaryLogo_Color_RGB.png" alt="Vault" />
+              </div>
+              <div class="flex h-24 items-center justify-center rounded-2xl bg-white px-6 ring-1 ring-slate-200/70 grayscale transition hover:grayscale-0 hover:shadow-md">
+                <img class="max-h-8" src="./assets/kubernetes-horizontal-color.png" alt="Kubernetes" />
+              </div>
+              <div class="flex h-24 items-center justify-center rounded-2xl bg-white px-6 ring-1 ring-slate-200/70 grayscale transition hover:grayscale-0 hover:shadow-md">
+                <img class="max-h-10" src="./assets/unzip-centos.png" alt="Linux" />
               </div>
             </div>
           </div>
         </div>
-      </div>
-      <!-- End of Solution architect-->
-    </div>
+      </section>
+
+      <!-- Off the keyboard -->
+      <section class="relative bg-white py-20">
+        <div class="mx-auto grid max-w-5xl items-center gap-10 px-4 sm:px-6 md:grid-cols-2">
+          <div class="reveal order-2 md:order-1">
+            <p class="text-sm font-semibold uppercase tracking-widest text-indigo-600">Off the keyboard</p>
+            <h2 class="mt-3 font-display text-4xl font-semibold text-ink">Speedcuber at heart</h2>
+            <p class="mt-5 text-lg leading-relaxed">
+              I've been a registered World Cube Association competitor since
+              2009. Solving a cube and debugging a distributed system have a
+              lot in common: you need pattern recognition, patience, and a
+              well-practised set of algorithms.
+            </p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href="https://www.worldcubeassociation.org/persons/2009SUND02" class="inline-flex items-center gap-2 rounded-xl border border-slate-300 px-5 py-2.5 font-medium text-ink transition hover:border-indigo-300 hover:bg-indigo-50">
+                <img width="20" height="20" src="./assets/profile_logos/1280px-World_Cube_Association.png" alt="" />
+                WCA profile
+              </a>
+              <button type="button" id="cube-toggle" class="rounded-xl bg-ink px-5 py-2.5 font-medium text-white transition hover:bg-indigo-800">Scramble</button>
+            </div>
+          </div>
+          <div class="reveal order-1 md:order-2">
+            <svg viewBox="-20 -10 144 150" class="mx-auto w-56 sm:w-72" role="img" aria-label="Illustration of a Rubik's-style cube">
+              <ellipse cx="52" cy="132" rx="46" ry="7" fill="#312e81" opacity=".12" />
+              <g class="float">
+                <g class="js-cube" id="hobby-cube"></g>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="relative overflow-hidden bg-ink py-20 text-white">
+        <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+          <div class="blob absolute -top-20 left-10 h-72 w-72 rounded-full bg-indigo-500"></div>
+          <div class="blob absolute -bottom-24 right-10 h-80 w-80 rounded-full bg-pink-500"></div>
+        </div>
+        <div class="relative mx-auto max-w-4xl px-4 text-center sm:px-6">
+          <svg viewBox="0 0 240 90" class="mx-auto h-20 w-auto" aria-hidden="true">
+            <path class="flow" d="M10 80C60 80 70 40 120 50S170 70 182 42" fill="none" stroke="#a5b4fc" stroke-width="2" stroke-dasharray="4 6" stroke-linecap="round" />
+            <g class="float">
+              <path d="M178 40 232 12 214 66 200 50Z" fill="#fff" />
+              <path d="M178 40 200 50 232 12Z" fill="#c7d2fe" />
+              <path d="M200 50 204 66 214 66Z" fill="#a5b4fc" />
+            </g>
+          </svg>
+          <h2 class="reveal mt-6 font-display text-4xl font-semibold sm:text-5xl">Let's build something that scales</h2>
+          <p class="reveal mx-auto mt-4 max-w-2xl text-lg text-indigo-100">
+            Whether you're designing a new platform, taming an existing one,
+            or need a hand with cloud infrastructure, I'd love to hear about it.
+          </p>
+          <div class="reveal mt-8 flex flex-wrap justify-center gap-3">
+            <a href="https://forms.gle/zZBgGhY8aJ1Q6qj3A" class="rounded-xl bg-white px-6 py-3 font-medium text-ink shadow-lg transition hover:-translate-y-0.5">Hire me</a>
+            <a href="/Kaushik_Sundar_CV.pdf" class="rounded-xl border border-white/30 px-6 py-3 font-medium text-white transition hover:-translate-y-0.5 hover:bg-white/10">Download résumé</a>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <!-- FOOTER -->
-    <!-- This example requires Tailwind CSS v2.0+ -->
-    <footer class="bg-slate-300">
-      <div class="max-w-7xl mx-auto py-12 px-4 overflow-hidden sm:px-6 lg:px-8">
-        <p class="mt-8 text-center text-sm text-gray-400">
-          Crafted with ❤️ in 🇮🇳 by
-          <span class="text-green-600">Kaushik Sundar</span>
-        </p>
+    <footer class="bg-cream">
+      <div class="mx-auto max-w-6xl px-4 py-10 text-center text-sm text-slate-500 sm:px-6">
+        Crafted with ❤️ in 🇮🇳 by
+        <span class="font-medium text-indigo-600">Kaushik Sundar</span>
       </div>
     </footer>
+
+    <script>
+      document.documentElement.classList.add("js");
+
+      // Fade sections in as they scroll into view
+      const revealer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("in");
+              revealer.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+      document.querySelectorAll(".reveal").forEach((el) => revealer.observe(el));
+
+      // Isometric cube: three 60×60 faces, each a 3×3 grid of stickers
+      const SVG_NS = "http://www.w3.org/2000/svg";
+      const COLORS = ["#ffffff", "#facc15", "#ef4444", "#f97316", "#3b82f6", "#22c55e"];
+      const FACES = [
+        { solved: "#ffffff", matrix: "0.866 -0.5 0.866 0.5 0 30" }, // top
+        { solved: "#22c55e", matrix: "0.866 0.5 0 1 0 30" }, // left
+        { solved: "#ef4444", matrix: "0.866 -0.5 0 1 52 60" }, // right
+      ];
+      const randomColor = () => COLORS[Math.floor(Math.random() * COLORS.length)];
+
+      function buildCube(group, scrambled) {
+        const stickers = [];
+        FACES.forEach((face) => {
+          const g = document.createElementNS(SVG_NS, "g");
+          g.setAttribute("transform", `matrix(${face.matrix})`);
+          const base = document.createElementNS(SVG_NS, "rect");
+          base.setAttribute("width", 60);
+          base.setAttribute("height", 60);
+          base.setAttribute("rx", 5);
+          base.setAttribute("fill", "#1e1b4b");
+          g.appendChild(base);
+          for (let i = 0; i < 9; i++) {
+            const s = document.createElementNS(SVG_NS, "rect");
+            s.setAttribute("x", (i % 3) * 20 + 2);
+            s.setAttribute("y", Math.floor(i / 3) * 20 + 2);
+            s.setAttribute("width", 16);
+            s.setAttribute("height", 16);
+            s.setAttribute("rx", 3);
+            s.setAttribute("class", "cube-sticker");
+            s.dataset.solved = face.solved;
+            s.style.fill = scrambled ? randomColor() : face.solved;
+            g.appendChild(s);
+            stickers.push(s);
+          }
+          group.appendChild(g);
+        });
+        return stickers;
+      }
+
+      document.querySelectorAll(".js-cube:not(#hobby-cube)").forEach((g) => buildCube(g, true));
+
+      const hobbyCube = document.getElementById("hobby-cube");
+      const toggle = document.getElementById("cube-toggle");
+      const stickers = buildCube(hobbyCube, true);
+      let solved = false;
+
+      function setSolved(next) {
+        solved = next;
+        stickers.forEach((s, i) => {
+          s.style.transitionDelay = `${i * 25}ms`;
+          s.style.fill = solved ? s.dataset.solved : randomColor();
+        });
+        toggle.textContent = solved ? "Scramble" : "Solve";
+      }
+
+      toggle.addEventListener("click", () => setSolved(!solved));
+
+      // Solve the cube the first time it comes into view
+      new IntersectionObserver(
+        (entries, obs) => {
+          if (entries[0].isIntersecting) {
+            setTimeout(() => setSolved(true), 400);
+            obs.disconnect();
+          }
+        },
+        { threshold: 0.6 }
+      ).observe(hobbyCube.closest("svg"));
+    </script>
   </body>
 </html>
