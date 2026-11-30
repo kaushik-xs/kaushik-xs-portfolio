@@ -89,6 +89,10 @@
     {
       "@type": "Organization",
       "name": "Redwood Labs"
+    },
+    {
+      "@type": "Organization",
+      "name": "Kelper Way Consulting"
     }
   ]
 }
@@ -152,6 +156,15 @@
       .t-data { background: #edd5b8; color: #d4802f; }
       .t-cloud { background: #edd5b8; color: #d4802f; }
       .cube-sticker { transition: fill 0.45s ease; }
+      .word-cloud { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.6rem 1.6rem; line-height: 1.1; }
+      .word-cloud li { display: inline-block; transition: color 0.4s ease; cursor: default; }
+      .word-cloud li:hover { color: #d4802f; }
+      .w5 { font-family: Fraunces, serif; font-weight: 600; font-size: clamp(2.2rem, 6vw, 3.6rem); color: #4a1f17; }
+      .w4 { font-family: Fraunces, serif; font-weight: 600; font-size: clamp(1.6rem, 4vw, 2.4rem); color: #4a1f17; }
+      .w3 { font-weight: 600; font-size: clamp(1.15rem, 2.6vw, 1.6rem); color: #4a1f17; }
+      .w2 { font-weight: 500; font-size: 1.1rem; color: rgba(74, 31, 23, 0.72); }
+      .w1 { font-family: "JetBrains Mono", monospace; font-size: 0.9rem; color: rgba(74, 31, 23, 0.5); }
+      .word-cloud .pulse { color: #d4802f; }
 
       .js .reveal { opacity: 0; }
       .js .reveal.in { opacity: 1; transition: opacity 0.7s ease, transform 0.7s ease; }
@@ -168,6 +181,11 @@
         @keyframes flow { to { stroke-dashoffset: -24; } }
         @keyframes blink { 50% { opacity: 0.25; } }
         @keyframes breathe { 50% { transform: scale(1.12); opacity: .7; } }
+        .word-cloud .pulse { animation: pulse-word 9.6s ease-in-out infinite; animation-delay: var(--d, 0s); }
+        @keyframes pulse-word {
+          0%, 30%, 100% { transform: scale(1); text-shadow: none; }
+          15% { transform: scale(1.1); text-shadow: 0 0 22px rgba(212, 128, 47, 0.55); }
+        }
       }
     </style>
   </head>
@@ -418,7 +436,7 @@
                   Today I'm the <strong class="font-semibold text-ink">CTO of <a href="https://epiictech.com" class="underline decoration-indigo-300 underline-offset-2 hover:text-indigo-600">EPIIC Tech</a></strong>,
                   building an agentic HR operating system, and the <strong class="font-semibold text-ink">CTO of Redwood Labs</strong>,
                   a product studio building software for operations and finance teams. Alongside both I work as a
-                  <strong class="font-semibold text-ink">software consultant</strong> helping teams design and ship their
+                  <strong class="font-semibold text-ink">software consultant</strong> through Kelper Way Consulting, helping teams design and ship their
                   platforms, and as a <strong class="font-semibold text-ink">mentor and skill coach</strong> helping engineers grow.
                 </p>
                 <p>
@@ -558,7 +576,8 @@
                 <div class="relative z-10 h-full rounded-2xl bg-gradient-to-br from-indigo-50 to-cream p-6 ring-1 ring-indigo-200">
                 <p class="text-xs font-semibold uppercase tracking-widest text-indigo-600">Consulting · Since 2022</p>
                 <h3 class="mt-1 font-display text-2xl font-semibold text-ink">Independent Consultant</h3>
-                <p class="font-medium text-indigo-600">Software · Mentoring · Skill coaching</p>
+                <p class="font-medium text-indigo-600">Kelper Way Consulting</p>
+                <p class="text-sm text-slate-500">Software · Mentoring · Skill coaching</p>
                 <p class="mt-3">I help teams design and ship platforms, and I help engineers grow through mentoring and hands-on coaching.</p>
                 <p class="mt-4 text-xs font-semibold uppercase tracking-widest text-indigo-600">Clients include</p>
                 <div class="mt-2 flex flex-wrap items-center gap-x-6 gap-y-3">
@@ -826,6 +845,71 @@
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <!-- Word cloud -->
+      <section id="words" class="relative overflow-hidden bg-white py-20">
+        <!-- a faint ensō behind the cloud -->
+        <svg class="pointer-events-none absolute left-1/2 top-1/2 h-[42rem] w-[42rem] -translate-x-1/2 -translate-y-1/2 opacity-[.18]" viewBox="0 0 120 120" aria-hidden="true">
+          <path d="M72 5.5A55 55 0 1 1 50 5.9" fill="none" stroke="#edd5b8" stroke-width="5" stroke-linecap="round" />
+        </svg>
+        <div class="relative mx-auto max-w-5xl px-4 sm:px-6">
+          <div class="reveal mx-auto max-w-2xl text-center">
+            <p class="text-sm font-semibold uppercase tracking-widest text-indigo-600">In a few words</p>
+            <h2 class="mt-3 font-display text-4xl font-semibold text-ink sm:text-5xl">What my work is made of</h2>
+            <p class="mt-4 text-lg">Ways of thinking, tools and pastimes, all in one place. The glowing ones are the words I keep coming back to.</p>
+          </div>
+          <ul class="reveal word-cloud mt-12" aria-label="Words that describe my work">
+              <li class="w1">Docker</li>
+              <li class="w1">Helm</li>
+              <li class="w3">Microservices</li>
+              <li class="w4 pulse" style="--d:1.2s">Mentoring</li>
+              <li class="w2">AWS</li>
+              <li class="w3">Kubernetes</li>
+              <li class="w1">GraphQL</li>
+              <li class="w3">Yoga</li>
+              <li class="w4 pulse" style="--d:3.6s">Holistic thinking</li>
+              <li class="w3">Terraform</li>
+              <li class="w2">Vault</li>
+              <li class="w3">Speedcubing</li>
+              <li class="w2">PostgreSQL</li>
+              <li class="w4 pulse" style="--d:6.0s">Agentic AI</li>
+              <li class="w2">Python</li>
+              <li class="w3">Observability</li>
+              <li class="w1">Linux</li>
+              <li class="w4 pulse" style="--d:2.4s">Curiosity</li>
+              <li class="w5 pulse" style="--d:0s">Architecture</li>
+              <li class="w5 pulse" style="--d:4.8s">Rust</li>
+              <li class="w4">Cloud</li>
+              <li class="w2">Scrum</li>
+              <li class="w5 pulse" style="--d:7.2s">First principles</li>
+              <li class="w3">Leadership</li>
+              <li class="w4">Infrastructure as code</li>
+              <li class="w2">GCP</li>
+              <li class="w3">Product</li>
+              <li class="w3">Node.js</li>
+              <li class="w2">Meditation</li>
+              <li class="w2">TypeScript</li>
+              <li class="w3">React</li>
+              <li class="w3 pulse" style="--d:8.4s">Skill coaching</li>
+              <li class="w2">OpenTofu</li>
+              <li class="w2">Cost efficiency</li>
+              <li class="w2">Grafana</li>
+              <li class="w2">Badminton</li>
+              <li class="w2">Java</li>
+              <li class="w2">Video editing</li>
+              <li class="w2">Low-code</li>
+              <li class="w2">MCP</li>
+              <li class="w2">Flutter</li>
+              <li class="w2">Serverless</li>
+              <li class="w1">Prometheus</li>
+              <li class="w2">DevOps</li>
+              <li class="w1">Django</li>
+              <li class="w1">Vue</li>
+              <li class="w1">GitHub Actions</li>
+              <li class="w1">MongoDB</li>
+          </ul>
         </div>
       </section>
 
